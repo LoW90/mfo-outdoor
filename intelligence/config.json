@@ -1,0 +1,53 @@
+{
+  "siteId": "mfo-outdoor",
+  "entrypoints": [
+    "shopify/theme/assets/outdoor-estate.js"
+  ],
+  "browser": {
+    "enabled": true,
+    "siteId": "mfo-outdoor",
+    "container": "#mfPicks",
+    "card": ":scope > .mf-pick",
+    "idSelector": "[data-detail]",
+    "idAttribute": "data-detail",
+    "facetSelector": ".mf-room__brand",
+    "sortSelector": "[data-mf-sort]",
+    "curatedValues": [
+      ""
+    ],
+    "experiments": [
+      {
+        "id": "po1",
+        "kind": "personalize-offer",
+        "hypothesis": "Offering on-device personalization (More like this / Less like this) raises outbound clicks per visitor compared with the generic page.",
+        "metric": "click-share",
+        "arms": [
+          {
+            "name": "control",
+            "weight": 0.5
+          },
+          {
+            "name": "treatment",
+            "weight": 0.5
+          }
+        ],
+        "control": "control",
+        "mde": 0.2,
+        "start": "2026-11-10",
+        "end": "2027-05-10"
+      }
+    ],
+    "outbound": {
+      "subIdParam": null
+    }
+  },
+  "catalogSchema": {
+    "numeric": [
+      "price_usd"
+    ],
+    "categorical": [
+      "brand",
+      "kind"
+    ]
+  }
+}

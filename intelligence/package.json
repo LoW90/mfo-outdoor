@@ -1,0 +1,13 @@
+{
+  "name": "mfo-outdoor-intelligence",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "sync": "node sync.mjs",
+    "check": "node sync.mjs --check",
+    "start": "node server.mjs"
+  }
+}
