@@ -24,7 +24,8 @@ export function posthogConfig(file = path.join(here, 'films', 'posthog.json')) {
   }
   if (!c || typeof c !== 'object') return null;
   if (c.enabled !== true || !/^phc_[A-Za-z0-9]+$/.test(c.key || '') || !/^https:\/\/[a-z0-9.-]+$/.test(c.host || '') || !/^[a-z0-9-]+$/.test(c.site || '')) return null;
-  return {site: c.site, key: c.key, host: c.host};
+  if (typeof c.runtimeUrl !== 'string' || !/^https:\/\/[a-z0-9.-]+\/api\/public\/posthog-runtime$/.test(c.runtimeUrl)) return null;
+  return {site: c.site, key: c.key, host: c.host, runtimeUrl: c.runtimeUrl};
 }
 export const posthogTag = c => `<script type="application/json" id="mf-posthog-config">${JSON.stringify(c)}</script>\n<script src="{{ 'mf-posthog.js' | asset_url }}" defer></script>`;
 

@@ -3,5 +3,6 @@
   "enabled": false,
   "site": "mfo-outdoor",
   "key": "",
-  "host": "https://us.i.posthog.com"
+  "host": "https://us.i.posthog.com",
+  "runtimeUrl": ""
 }
