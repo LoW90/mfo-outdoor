@@ -1,0 +1,8 @@
+{
+  "note": "Written by mfo-mLintelligence scripts/page-extras.mjs from portfolio/posthog.json (D-040). Do not edit; regenerate.",
+  "enabled": false,
+  "site": "mfo-outdoor",
+  "key": "",
+  "host": "https://us.i.posthog.com",
+  "runtimeUrl": ""
+}
